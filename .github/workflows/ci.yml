@@ -8,7 +8,7 @@ on:       #eventos que dispara el workflow
   workflow_dispatch:
 
 jobs:
-  run_test:
+  run-test:
     name: Run Test
     runs-on: ubuntu-latest
 
